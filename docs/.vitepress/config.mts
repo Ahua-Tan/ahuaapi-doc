@@ -28,7 +28,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'Ahua API 文档',
   description: 'Ahua API 统一中转站的客户端接入、API 调用和 VIP 售后指南。',
-  base: '/newapi-doc/',
+  base: '/ahuaapi-doc/',
   themeConfig: {
     nav: [
       { text: '接入指南', link: '/guide/quick-start' },
