@@ -32,5 +32,6 @@ sidebarOrder: 10
 | [Cherry Studio](../clients/cherry-studio.md) | `https://api.ahua.live` | OpenAI API 地址，由客户端补全路径 |
 | [DeepSeek Harness](../clients/deepseek-harness.md) | `https://api.ahua.live/v1` | API 地址 / Base URL |
 | [腾讯 WorkBuddy](../clients/workbuddy.md) | `https://api.ahua.live/v1/chat/completions` | 接口地址 |
+| [ChatGPT 桌面版 Codex](../clients/chatgpt-codex.md) | `https://api.ahua.live/v1` | 配合 CC Switch 本地路由或 Codex++ 协议转换 |
 
 按自己客户端的那一行填写，并在新会话里选中 Ahua API 下的模型。发送「请只回复：连接成功」，再到控制台的「使用日志」核对调用。也可以直接用 [API 参考](../api/openai-compatible.md)中的终端命令。

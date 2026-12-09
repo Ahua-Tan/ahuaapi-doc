@@ -24,6 +24,10 @@ features:
     details: 填写完整聊天接口，并在任务里切换到自定义模型。
     link: /clients/workbuddy
     linkText: 查看步骤
+  - title: ChatGPT 桌面版 Codex
+    details: 配合 CC Switch 或 Codex++ 配置 GPT 编程模型，按步骤完成连接。
+    link: /clients/chatgpt-codex
+    linkText: 查看接入方法
   - title: API 调用
     details: 用终端列出可见模型，发送一条聊天请求。
     link: /api/openai-compatible
@@ -33,7 +37,7 @@ features:
     link: /support/troubleshooting
     linkText: 按错误排查
   - title: VIP 售后
-    details: 加入 QQ 频道，查看服务公告并交流接入问题。
+    details: 通过售后邮箱反馈账号、充值和调用问题，或加入 QQ 群交流接入问题。
     link: /support/contact
     linkText: 查看售后入口
 ---
