@@ -19,13 +19,41 @@ ChatGPT 里的普通聊天页面使用 ChatGPT 账号和它自己的模型，不
 
 ## Windows 下载
 
-请从项目官方页面下载。普通 Windows 电脑通常选择 **x64 / x64 Setup**；只有 Windows 设备标注为 ARM 时才选择 ARM64。
+Intel 或 AMD 的 64 位 Windows 电脑请选择 **x64 / x64 Setup**。ARM 电脑请选择 **ARM64**。
 
 | 软件 | 官方下载 | 中文 / 国内访问入口 | Windows 安装包 |
 | --- | --- | --- | --- |
-| ChatGPT 桌面版（内含 Codex） | [OpenAI 下载页](https://chatgpt.com/download/) | [Microsoft Store 官方页面](https://apps.microsoft.com/detail/9plm9xgg6vks) | 在 OpenAI 下载页选择 Windows，或在 Microsoft Store 点“获取” |
+| ChatGPT 桌面版（内含 Codex） | [OpenAI 下载页](https://chatgpt.com/download/)<br>[Microsoft Store 官方页面](https://apps.microsoft.com/detail/9plm9xgg6vks) | **[下载 ChatGPT 完整离线安装包（x64 EXE）](http://tanahua.cn:8080/d/%E6%9C%AC%E5%9C%B0%E5%AD%98%E5%82%A8/%E8%BD%AF%E4%BB%B6%E8%B5%84%E6%BA%90%E5%BA%93/ChatGPT-Offline-Setup-x64.exe?sign=xJR2T83Dd6NMIEBtad5OHrabxu3XBvfGQ7UlWzdfal4=:0)** | x64 电脑下载后双击安装。ARM 电脑请使用下方的官方 ARM64 MSIX。 |
 | CC Switch | [GitHub 最新版本](https://github.com/farion1231/cc-switch/releases/latest) | [CC Switch 中文官网 Windows 下载页](https://ccswitch.io/download) | 选择 `Windows` 下载 x64 `.msi`；ARM 电脑选择文件名带 `arm64` 的安装包 |
 | Codex++（可选） | [GitHub 最新版本](https://github.com/BigPizzaV3/CodexPlusPlus/releases/latest) | [Codex++ 中文官网与教程](https://codexpp.cc/guide.html) | 下载最新版本里的 `CodexPlusPlus-*-windows-x64-setup.exe` |
+
+### 双击安装 ChatGPT（Windows x64）
+
+1. 点击表格中的 **下载 ChatGPT 完整离线安装包（x64 EXE）**。
+2. 下载完成后，打开「下载」文件夹，双击 `ChatGPT-Offline-Setup-x64.exe`。出现管理员权限提示时，点「是」。
+3. 等安装完成，在 Windows「开始」菜单搜索并打开 **ChatGPT**。
+
+这个 EXE 由本站使用 OpenAI 官方完整应用和离线许可证封装，可以离线安装。登录和使用 ChatGPT 需要联网。
+
+::: details 官方 MSIX 安装方式（x64 / ARM64）
+下载对应的 [x64 MSIX](https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix) 或 [ARM64 MSIX](https://persistent.oaistatic.com/codex-app-prod/ChatGPT-arm64.msix)，再下载[离线许可证](https://persistent.oaistatic.com/codex-app-prod/ChatGPT-License.xml)。
+
+1. 如果浏览器打开了许可证页面，右键下载链接，选择「链接另存为」，文件名保留 `ChatGPT-License.xml`。
+2. 把安装包和许可证放进同一个文件夹。把安装包重命名为 `ChatGPT.msix`，然后在文件资源管理器中点击地址栏，复制这个文件夹的路径。
+3. 打开「开始」菜单，搜索 **Windows PowerShell**，选择「以管理员身份运行」。粘贴下面这行，把引号里的文字换成刚复制的文件夹路径，按回车。
+
+   ```powershell
+   Set-Location -LiteralPath "在这里粘贴文件夹路径"
+   ```
+
+4. 粘贴下面的安装命令，按回车。命令完成后，从「开始」菜单搜索并打开 **ChatGPT**。
+
+   ```powershell
+   Add-AppxProvisionedPackage -Online -PackagePath .\ChatGPT.msix -LicensePath .\ChatGPT-License.xml -Regions all
+   ```
+
+下载后的两个文件可以复制到另一台电脑上离线安装。打开 ChatGPT 登录和使用时需要联网。参见 [OpenAI 官方离线安装说明](https://learn.chatgpt.com/docs/enterprise/windows-deployment#install-from-an-offline-package)。
+:::
 
 如果你打算用终端里的 Codex 命令行而不是 ChatGPT 桌面版，还需要按 [OpenAI 官方说明](https://developers.openai.com/codex/cli/)安装 Codex CLI。使用 ChatGPT 桌面版的读者不需要安装命令行工具。
 
